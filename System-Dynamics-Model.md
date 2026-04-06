@@ -784,8 +784,8 @@ Reinforcing   Loop (R3) | Microgrid   Energy Use — Fossil Fuel Use — Fossil 
 Reinforcing   Loop (R4) | Electrification   of Households — Time Spent on House Chores — Hours Worked — Household Income   — Microgrid Utility — Electrification of Households
 Reinforcing   Loop (R5) | Household   Income — Dropout Rate — Average Schooling — Household Income
 Reinforcing   Loop (R6) | Household   Income — Business Income — Capital Investments — Job Creation — Household   Income
-Reinforcing   Loop (R7) | Microgrid   Energy Use— Net Microgrid Income—Timely Repair and Maintenance—Reliability— Microgrid   Utility —Electrification of Households—Electricity Demand—Microgrid Energy   Use
-Balancing   Loop (B1) | Electricity   Demand — Microgrid Energy Use — Reliability — Electricity Demand
+Reinforcing   Loop (R7) | Microgrid   Energy Use— Net Microgrid Income—Timely Repair and Maintenance—Reliability— Microgrid   Utility —Electrification of Households—Electricity Demand —> Microgrid Energy   Use
+Balancing   Loop (B1) | Electricity   Demand —> Microgrid Energy Use —> Reliability —> Electricity Demand
 
 
 
