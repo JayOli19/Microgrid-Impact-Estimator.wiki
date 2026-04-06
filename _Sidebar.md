@@ -1,9 +1,7 @@
 ## Overview
 - [[Home]]
-- [[Getting Started]]
 
 ## Model Design
-- [[Modelling Approach]]
 - [[Model Architecture]]
 - [[Causal Loop Structure]]
 
@@ -11,7 +9,7 @@
 - [[System Dynamics Sub-Model]]
 - [[Reliability and Maintenance]]
 - [[Load Balancing and Failure Rates]]
-- [[Discounted Social Welfare Function]]
+- [[Discounted Social Welfare Function (DSWF)]]
 
 ## Agent-Based Model
 - [[Agent-Based Sub-Model]]
@@ -20,12 +18,11 @@
 - [[Education and Future Income]]
 
 ## Impacts
-- [[Economic Impacts]]
-- [[Health and Safety Impacts]]
+- [[Education and Future Income]]
 - [[Indoor Air Quality and Health]]
 - [[Emissions and Cost Savings]]
 - [[Composite Impact Indicator]]
 
 ## Assumptions and Further Work
 - [[Assumptions and Limitations]]
-- [[Future Work]]
+- [[Futher Work]]
