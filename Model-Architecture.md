@@ -20,3 +20,6 @@ The model architecture was implemented using the **BPTK-Py** Python library, whi
 4. Social, economic, and environmental indicators are computed at the agent level.
 5. Aggregated indicators are passed back to the SD model.
 6. The process repeats at each time step.
+
+Below is a UML diagram of the hybrid model
+![alt](https://github.com/JayOli19/Microgrid-Impact-Estimator/blob/main/wiki_images/UML%20SD_ABM.png)
