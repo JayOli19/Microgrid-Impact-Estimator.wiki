@@ -1,4 +1,6 @@
-The model includes multiple reinforcing and balancing loops that govern system behavior.
+The model includes multiple reinforcing and balancing loops that govern system behaviour.
+
+![alt](https://github.com/JayOli19/Microgrid-Impact-Estimator/blob/main/wiki_images/final%20CLD.png)
 
 ## Reinforcing Loops
 - **R1:** Appliance adoption → demand → emissions → health → adoption
