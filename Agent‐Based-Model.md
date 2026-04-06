@@ -1,27 +1,12 @@
-# Agent-Based Model
+# Agent-Based Sub-Model
 
-The Agent-Based Model represents heterogeneous actors interacting within the microgrid system.
+The Agent-Based Model represents households and their members.
 
-## Agent Types
-- Households
+Each household may include:
+- Adult men
+- Adult women
+- Children
 
-## Agent States
-Agents transition between states such as:
-- Potential user
-- Connected user
-- Active economic participant
+Member attributes include age, gender, education, employment status, income, and health exposure.
 
-## Decision Logic
-Adoption decisions are influenced by:
-- Perceived reliability
-- Economic benefits
-- Social influence
-- Policy or outreach interventions
-
-## Social Interaction
-Agents interact through:
-- Word-of-mouth communication
-- Observation of peer outcomes
-- Community-level learning effects
-
-The ABM captures how local interactions give rise to emergent adoption patterns.
+Households interact with the microgrid and make adoption decisions based on perceived utility.
