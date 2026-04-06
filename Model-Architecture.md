@@ -1,7 +1,7 @@
 
 ---
 
-# **Model Architecture**
+## **Model Architecture**
 
 ```markdown
 # Model Architecture
