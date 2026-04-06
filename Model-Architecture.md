@@ -27,4 +27,3 @@ This approach allows the model to capture both:
 4. Feedback loops amplify or dampen system performance
 
 This architecture aims to provide a comprehensive model of the socio-technical system.
-<img width="903" height="643" alt="image" src="https://github.com/user-attachments/assets/eb044e2e-e20e-4f34-af43-4b458283d427" />
