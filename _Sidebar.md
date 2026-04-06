@@ -25,4 +25,4 @@
 
 ## Assumptions and Further Work
 - [[Assumptions and Limitations]]
-- [[Futher Work]]
+- [[Further Work]]
