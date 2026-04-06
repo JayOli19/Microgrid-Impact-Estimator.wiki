@@ -5,6 +5,6 @@ A single-zone box model estimates indoor PM2.5 concentration, accounting for:
 - Appliance emissions
 - Room volume
 
-Exposure is adjusted by gender- and age-specific exposure ratios.
+Exposure is adjusted by gender and age-specific exposure ratios.
 
 Health outcomes are estimated using an integrated exposure–response (IER) function for ischemic heart disease.
