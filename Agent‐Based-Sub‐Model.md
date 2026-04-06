@@ -1,5 +1,3 @@
-# Agent-Based Sub-Model
-
 The Agent-Based Model represents households and their members.
 
 Each household may include:
