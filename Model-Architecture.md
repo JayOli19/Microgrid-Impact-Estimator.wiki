@@ -4,7 +4,7 @@
 ## **Model Architecture**
 
 ```markdown
-# Model Architecture
+## Model Architecture
 
 The Microgrid Project Toolkit uses a **hybrid modeling framework** that combines:
 
