@@ -1,24 +1,22 @@
-
 # Model Architecture
 
-The Microgrid Project Toolkit uses a **hybrid modeling framework** that combines:
+The overall system structure is represented using a **Causal Loop Diagram (CLD)** and a **hybrid SD–ABM architecture**.
 
-- Agent-Based Modeling (ABM)
-- System Dynamics (SD)
+The CLD builds on prior work assessing the sustainability of rural mini-grids and captures reinforcing and balancing feedback loops linking:
+- Adoption
+- Energy use
+- Reliability
+- Income
+- Health
+- Education
+- Emissions
 
-This approach allows the model to capture both:
-- Individual decision-making behavior
-- Aggregate feedback-driven system behavior
+The model architecture was implemented using the **BPTK-Py** Python library, which supports SD, ABM, and hybrid modeling.
 
-## High-Level Structure
-- Agents make adoption and usage decisions
-- Aggregate system performance influences agent perceptions
-- Feedback loops drive long-term dynamics
-
-## Information Flow
-1. Agents adopt or reject microgrid access
-2. Adoption affects system load and revenue
-3. System reliability and benefits influence future adoption
-4. Feedback loops amplify or dampen system performance
-
-This architecture enables realistic modeling of socio-technical systems.
+## Hybrid Execution Logic
+1. The SD sub-model computes system-level states such as reliability, net income, and available jobs.
+2. The ABM instantiates household agents and member agents.
+3. Households decide whether to connect to the microgrid and adopt appliances.
+4. Social, economic, and environmental indicators are computed at the agent level.
+5. Aggregated indicators are passed back to the SD model.
+6. The process repeats at each time step.
