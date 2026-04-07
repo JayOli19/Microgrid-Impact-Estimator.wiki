@@ -18,7 +18,6 @@
 - [[Education and Future Income]]
 
 ## Impacts
-- [[Education and Future Income]]
 - [[Indoor Air Quality and Health]]
 - [[Emissions and Cost Savings]]
 - [[Composite Impact Indicator]]
