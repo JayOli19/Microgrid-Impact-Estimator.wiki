@@ -6,7 +6,7 @@ The System Dynamics sub-model captures system-level dynamics related to:
 - Job creation
 - Discounted social welfare
 
-It represents the aggregate behavior of the system and operationalizes key feedback loops from the CLD.
+It represents the aggregate behaviour of the system and operationalizes key feedback loops from the CLD.
 
 ## Stock-Flow Diagram
 
